@@ -31,7 +31,7 @@
   "percent": "Procent",
   "price_settings": "Wartości cen",
   "reset_values": "Ustaw ceny na 0, gdy stacja jest zamknięta",
-  "reset_values_info": "Gdy stacja jest zamknięta, adapter ustawia jej ceny na 0. W przeciwnym razie zachowywane są ostatnie ceny.",
+  "reset_values_info": "Po włączeniu adapter ustawia ceny zamkniętej stacji na 0. Po wyłączeniu zachowywane są ostatnie ceny zamkniętej stacji.",
   "settingsTab": "Ustawienia adaptera",
   "spacerInterval": "Interwał odpytywania",
   "stationCity": "Miasto",

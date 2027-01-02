@@ -31,7 +31,7 @@
   "percent": "Percent",
   "price_settings": "Price values",
   "reset_values": "Set prices to 0 when the gas station is closed",
-  "reset_values_info": "When a gas station is closed, the adapter sets its prices to 0. Otherwise the last prices are kept.",
+  "reset_values_info": "If enabled, the adapter sets the prices of a closed gas station to 0. If disabled, the last prices of a closed gas station are kept.",
   "settingsTab": "Adapter settings",
   "spacerInterval": "Query interval",
   "stationCity": "City",

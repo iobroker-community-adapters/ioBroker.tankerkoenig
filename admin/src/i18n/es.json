@@ -31,7 +31,7 @@
   "percent": "Porcentaje",
   "price_settings": "Valores de precios",
   "reset_values": "Poner los precios a 0 cuando la gasolinera esté cerrada",
-  "reset_values_info": "Cuando una gasolinera está cerrada, el adaptador pone sus precios a 0. De lo contrario, se conservan los últimos precios.",
+  "reset_values_info": "Si está activado, el adaptador pone a 0 los precios de una gasolinera cerrada. Si está desactivado, se conservan los últimos precios de una gasolinera cerrada.",
   "settingsTab": "Configuración del adaptador",
   "spacerInterval": "Intervalo de consulta",
   "stationCity": "Ciudad",

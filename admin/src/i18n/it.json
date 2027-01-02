@@ -31,7 +31,7 @@
   "percent": "Percentuale",
   "price_settings": "Valori dei prezzi",
   "reset_values": "Imposta i prezzi a 0 quando il distributore è chiuso",
-  "reset_values_info": "Quando un distributore è chiuso, l'adattatore imposta i suoi prezzi a 0. Altrimenti vengono mantenuti gli ultimi prezzi.",
+  "reset_values_info": "Se attivato, l'adattatore imposta a 0 i prezzi di un distributore chiuso. Se disattivato, vengono mantenuti gli ultimi prezzi di un distributore chiuso.",
   "settingsTab": "Impostazioni dell'adattatore",
   "spacerInterval": "Intervallo di interrogazione",
   "stationCity": "Città",

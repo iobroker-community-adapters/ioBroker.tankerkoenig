@@ -31,7 +31,7 @@
   "percent": "Porcentagem",
   "price_settings": "Valores de preço",
   "reset_values": "Definir os preços como 0 quando o posto estiver fechado",
-  "reset_values_info": "Quando um posto está fechado, o adaptador define seus preços como 0. Caso contrário, os últimos preços são mantidos.",
+  "reset_values_info": "Se ativado, o adaptador define os preços de um posto fechado como 0. Se desativado, os últimos preços de um posto fechado são mantidos.",
   "settingsTab": "Configurações do adaptador",
   "spacerInterval": "Intervalo de consulta",
   "stationCity": "Cidade",

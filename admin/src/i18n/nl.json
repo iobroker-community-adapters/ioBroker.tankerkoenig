@@ -31,7 +31,7 @@
   "percent": "Percentage",
   "price_settings": "Prijswaarden",
   "reset_values": "Prijzen op 0 zetten als het tankstation gesloten is",
-  "reset_values_info": "Als een tankstation gesloten is, zet de adapter de prijzen op 0. Anders blijven de laatste prijzen behouden.",
+  "reset_values_info": "Indien ingeschakeld, zet de adapter de prijzen van een gesloten tankstation op 0. Indien uitgeschakeld, blijven de laatste prijzen van een gesloten tankstation behouden.",
   "settingsTab": "Adapterinstellingen",
   "spacerInterval": "Opvraaginterval",
   "stationCity": "Stad",

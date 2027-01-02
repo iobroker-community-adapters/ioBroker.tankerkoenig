@@ -31,7 +31,7 @@
   "percent": "Prozent",
   "price_settings": "Preiswerte",
   "reset_values": "Preise auf 0 setzen, wenn die Tankstelle geschlossen ist",
-  "reset_values_info": "Ist eine Tankstelle geschlossen, setzt der Adapter ihre Preise auf 0. Sonst bleiben die letzten Preise erhalten.",
+  "reset_values_info": "Wenn aktiviert, setzt der Adapter die Preise einer geschlossenen Tankstelle auf 0. Wenn deaktiviert, bleiben die letzten Preise einer geschlossenen Tankstelle erhalten.",
   "settingsTab": "Adapter-Einstellungen",
   "spacerInterval": "Abfrageintervall",
   "stationCity": "Stadt",

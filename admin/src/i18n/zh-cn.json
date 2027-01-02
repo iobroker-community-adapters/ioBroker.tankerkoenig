@@ -31,7 +31,7 @@
   "percent": "百分比",
   "price_settings": "价格值",
   "reset_values": "加油站关闭时将价格设为 0",
-  "reset_values_info": "加油站关闭时，适配器会将其价格设为 0。否则保留最后的价格。",
+  "reset_values_info": "启用后，适配器会将已关闭加油站的价格设为 0。禁用后，保留已关闭加油站的最后价格。",
   "settingsTab": "适配器设置",
   "spacerInterval": "轮询间隔",
   "stationCity": "城市",
