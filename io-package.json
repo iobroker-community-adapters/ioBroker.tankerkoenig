@@ -5,16 +5,16 @@
     "news": {
       "3.4.0": {
         "en": "Adapter requires node.js 18 and js-controller >= 5 now\nDependencies have been updated",
-        "de": "Adapter benötigt node.js 18 und js-controller >= 5 jetzt\nAbhängigkeiten wurden aktualisiert",
-        "ru": "Адаптер требует node.js 18 и js-controller >= 5 сейчас\nЗависимость обновлена",
-        "pt": "Adapter requer node.js 18 e js-controller >= 5 agora\nAs dependências foram atualizadas",
-        "nl": "Adapter vereist node.js 18 en js-controller Nu 5\nAfhankelijkheden zijn bijgewerkt",
-        "fr": "Adaptateur nécessite node.js 18 et js-controller >= 5 maintenant\nLes dépendances ont été actualisées",
-        "it": "Adattatore richiede node.js 18 e js-controller >= 5 ora\nLe dipendenze sono state aggiornate",
-        "es": "Adaptador requiere node.js 18 y js-controller √= 5 ahora\nSe han actualizado las dependencias",
-        "pl": "Adapter wymaga node.js 18 i sterownika js- > = 5 teraz\nZaktualizowano zależności",
-        "uk": "Адаптер вимагає node.js 18 і js-controller >= 5 тепер\nЗалежність було оновлено",
-        "zh-cn": "适配器需要节点.js 18和js控制器 QQ 现在5号\n依赖关系已更新"
+        "de": "Der Adapter benötigt jetzt node.js 18 und js-controller >= 5\nAbhängigkeiten wurden aktualisiert",
+        "ru": "Теперь адаптеру требуются node.js 18 и js-controller >= 5\nЗависимости обновлены",
+        "pt": "O adaptador agora requer node.js 18 e js-controller >= 5\nAs dependências foram atualizadas",
+        "nl": "De adapter vereist nu node.js 18 en js-controller >= 5\nAfhankelijkheden zijn bijgewerkt",
+        "fr": "L'adaptateur nécessite désormais node.js 18 et js-controller >= 5\nLes dépendances ont été mises à jour",
+        "it": "L'adattatore ora richiede node.js 18 e js-controller >= 5\nLe dipendenze sono state aggiornate",
+        "es": "El adaptador ahora requiere node.js 18 y js-controller >= 5\nSe han actualizado las dependencias",
+        "pl": "Adapter wymaga teraz node.js 18 i js-controller >= 5\nZaktualizowano zależności",
+        "uk": "Тепер адаптеру потрібні node.js 18 і js-controller >= 5\nЗалежності оновлено",
+        "zh-cn": "适配器现在需要 node.js 18 和 js-controller >= 5\n依赖项已更新"
       },
       "3.3.7": {
         "en": "added difference to jsonTable #116\nadded a log message for the error `parameter error`\nset the name length to 34 characters\nAdded verification if the api key is encrypted\nupdated the Dependencies",
@@ -96,30 +96,30 @@
       }
     },
     "titleLang": {
-      "en": "Tankerkoenig Fuel prices",
+      "en": "Tankerkoenig fuel prices",
       "de": "Tankerkönig Spritpreise",
-      "ru": "Tankerkoenig Цены на топливо",
+      "ru": "Цены на топливо Tankerkoenig",
       "pt": "Preços de combustível Tankerkoenig",
-      "nl": "Tankerkoenig Brandstofprijzen",
+      "nl": "Tankerkoenig brandstofprijzen",
       "fr": "Prix du carburant Tankerkoenig",
       "it": "Prezzi del carburante Tankerkoenig",
       "es": "Precios del combustible Tankerkoenig",
-      "pl": "Tankerkoenig Ceny paliwa",
-      "uk": "Tankerkoenig Ціни на паливо",
-      "zh-cn": "Tankerkoenig燃料价格"
+      "pl": "Ceny paliw Tankerkoenig",
+      "uk": "Ціни на паливо Tankerkoenig",
+      "zh-cn": "Tankerkoenig 燃油价格"
     },
     "desc": {
       "en": "Tankerkoenig fuel prices",
       "de": "Tankerkönig Spritpreise",
-      "ru": "Tankerkoenig Цены на топливо",
+      "ru": "Цены на топливо Tankerkoenig",
       "pt": "Preços de combustível Tankerkoenig",
-      "nl": "Tankerkoenig Brandstofprijzen",
+      "nl": "Tankerkoenig brandstofprijzen",
       "fr": "Prix du carburant Tankerkoenig",
       "it": "Prezzi del carburante Tankerkoenig",
       "es": "Precios del combustible Tankerkoenig",
-      "pl": "Tankerkoenig Ceny paliwa",
-      "uk": "Tankerkoenig Ціни на паливо",
-      "zh-cn": "Tankerkoenig燃料价格"
+      "pl": "Ceny paliw Tankerkoenig",
+      "uk": "Ціни на паливо Tankerkoenig",
+      "zh-cn": "Tankerkoenig 燃油价格"
     },
     "authors": [
       "pix",
