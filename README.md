@@ -29,6 +29,7 @@ reporting see [Sentry-Plugin Documentation](https://github.com/ioBroker/plugin-s
 - (copilot) Adapter requires node.js >= 22 now
 - (copilot) Adapter requires admin >= 7.7.22 now
 * (@klein0r) Adapter requires node.js 20 and js-controller >= 6 now
+- (@Apollon77) Revised all texts and the translations
 
 ### 3.4.0 (2024-04-28)
 * (mcm1957) Adapter requires node.js 18 and js-controller >= 5 now
